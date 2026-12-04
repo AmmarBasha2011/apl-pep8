@@ -1,0 +1,20 @@
+{
+  "name": "pep8",
+  "package": "pep8",
+  "version": "1.0.0",
+  "title": "مكتبة pep8 — مكتبة pep8 للغة APL للغة APL",
+  "description": "مكتبة pep8 للغة APL. كلمات عربية للغة APL تلف حزمة pep8.",
+  "entry": "pep8_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pep8"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pep8"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pep8"
+}
