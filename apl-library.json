@@ -3,7 +3,7 @@
  "package": "pep8",
  "version": "1.0.0",
  "title": "مكتبة pep8 للغة APL",
- "description": "مكتبة pep8 للغة APL. كلمات عربية للغة APL تلف حزمة pep8.",
+ "description": "فحص أسلوب شيفرة بايثون بأسماء عربية: التقارير والأخطاء والإحصاءات.",
  "entry": "pep8_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
